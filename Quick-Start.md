@@ -27,6 +27,8 @@ let json = feed.to_json().unwrap();
 
 Serve RSS as `application/rss+xml`, Atom as `application/atom+xml`, and JSON Feed as `application/feed+json`. Those values are `RSS_MIME`, `ATOM_MIME`, and `JSON_FEED_MIME`.
 
+A longer blog sample, an enclosure, and a hub are on [Examples](Examples).
+
 An author string is `email (name)`, a bare email, or a name:
 
 ```rust

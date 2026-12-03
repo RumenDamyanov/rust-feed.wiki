@@ -11,8 +11,11 @@ Repository: [RumenDamyanov/rust-feed](https://github.com/RumenDamyanov/rust-feed
 - [Installation](Installation)
 - [Quick start](Quick-Start)
 - [Formats](Formats)
+- [Examples](Examples)
 - [JSON Feed](JSON-Feed)
 - [Validation](Validation)
+- [Serving the file](Serving)
+- [Laravel Rust](Laravel-Rust)
 - [Development](Development)
 
 ### How this crate differs
@@ -23,5 +26,6 @@ Repository: [RumenDamyanov/rust-feed](https://github.com/RumenDamyanov/rust-feed
 - RSS dates are RFC 1123 in UTC.
 - `false` and `0` are written for the expired flag and the RSS TTL.
 - Extension values are JSON strings. iTunes and Dublin Core are not in this beta.
+- There is no framework adapter. [Serving](Serving) shows a file and an Axum route. [Laravel Rust](Laravel-Rust) shows routes in a Laravel Rust 0.1 application.
 
 The other feed packages are [php-feed](https://github.com/RumenDamyanov/php-feed), [npm-feed](https://github.com/RumenDamyanov/npm-feed), and [go-feed](https://github.com/RumenDamyanov/go-feed). The other Rust document crate is [rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap).

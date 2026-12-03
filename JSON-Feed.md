@@ -4,6 +4,26 @@
 
 The feed needs a title. Items may be an empty array. Each item that you add needs an id and HTML or plain text.
 
+```rust
+use rumenx_feed::{Feed, Item};
+
+fn json_body() -> Result<String, rumenx_feed::Error> {
+    let mut item = Item::new("Hello");
+    item.guid = Some("https://example.com/hello".to_owned());
+    item.content_text = Some("A post".to_owned());
+    item.categories.push("notes".to_owned());
+
+    let mut feed = Feed::new();
+    feed.set_title("Blog")?
+        .set_link("https://example.com")?
+        .set_feed_url("https://example.com/feed.json")?
+        .add_item(item)?;
+    feed.to_json()
+}
+```
+
+That document has `version`, `title`, `home_page_url`, `feed_url`, and one item. It has no `description`, because JSON Feed does not require one. RSS and Atom still do.
+
 | Feed field | JSON name |
 | --- | --- |
 | `link` | `home_page_url` |

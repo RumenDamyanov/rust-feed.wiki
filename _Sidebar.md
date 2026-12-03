@@ -9,8 +9,14 @@
 ### 📄 Documents
 
 - 🧩 [Formats](Formats)
+- 📝 [Examples](Examples)
 - 🗞️ [JSON Feed](JSON-Feed)
 - ✅ [Validation](Validation)
+
+### 🔌 Use it
+
+- 📤 [Serving](Serving)
+- 🦀 [Laravel Rust](Laravel-Rust)
 
 ### 🛠️ Project
 

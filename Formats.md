@@ -8,7 +8,28 @@
 
 ### RSS
 
-The channel needs a title, a description, and an absolute home-page link. Each item needs a title or a description. Dates are RFC 1123 in UTC. `lastBuildDate` is omitted when `set_updated` was not called.
+The channel needs a title, a description, and an absolute home-page link. Each item needs a title or a description. Dates are RFC 1123 in UTC, such as `Sun, 01 Mar 2026 15:04:05 GMT`. `lastBuildDate` is omitted when `set_updated` was not called.
+
+After the [quick start](Quick-Start), `to_rss` includes:
+
+```xml
+<rss version="2.0">
+  <channel>
+    <title>Blog</title>
+    <description>Latest posts</description>
+    <link>https://example.com</link>
+    <lastBuildDate>Sun, 01 Mar 2026 15:04:05 GMT</lastBuildDate>
+    <item>
+      <title>Hello</title>
+      <description>A post</description>
+      <link>https://example.com/hello</link>
+      <guid>https://example.com/hello</guid>
+    </item>
+  </channel>
+</rss>
+```
+
+The date in that snippet is illustrative. Your `set_updated` value replaces it.
 
 `set_ttl(0)` writes `<ttl>0</ttl>`. The channel image needs a URL, a title, and a link. Width and height are optional, and `0` is written when set.
 

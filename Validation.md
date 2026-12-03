@@ -15,3 +15,11 @@ Setters and `add_item` return `rumenx_feed::Error` and leave the feed unchanged 
 A title by itself is enough to store an item. JSON Feed still rejects that item until it has content. Atom rejects an item whose title is blank, even when the body is present.
 
 Relative URLs are rejected. Blank text is rejected.
+
+```rust
+let mut feed = rumenx_feed::Feed::new();
+assert!(feed.set_link("/blog").is_err());
+assert!(feed.link().is_empty());
+```
+
+`set_link` did not store `/blog`. A later `set_link("https://example.com")` can succeed.
