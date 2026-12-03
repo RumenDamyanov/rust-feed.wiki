@@ -28,4 +28,4 @@ Repository: [RumenDamyanov/rust-feed](https://github.com/RumenDamyanov/rust-feed
 - Extension values are JSON strings. iTunes and Dublin Core are not in this beta.
 - There is no framework adapter. [Serving](Serving) shows a file and an Axum route. [Laravel Rust](Laravel-Rust) shows routes in a Laravel Rust 0.1 application.
 
-The other feed packages are [php-feed](https://github.com/RumenDamyanov/php-feed), [npm-feed](https://github.com/RumenDamyanov/npm-feed), and [go-feed](https://github.com/RumenDamyanov/go-feed). The other Rust document crate is [rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap).
+The other feed packages are [php-feed](https://github.com/RumenDamyanov/php-feed), [npm-feed](https://github.com/RumenDamyanov/npm-feed), and [go-feed](https://github.com/RumenDamyanov/go-feed). The other Rust crates are [rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap), [rust-calendar](https://github.com/RumenDamyanov/rust-calendar), [rust-vcard](https://github.com/RumenDamyanov/rust-vcard), and [rust-seo](https://github.com/RumenDamyanov/rust-seo). Each has its own API.
